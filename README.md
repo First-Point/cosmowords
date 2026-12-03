@@ -4,8 +4,8 @@
 
 CosmoWords is a space themed word puzzle game for iOS and Android developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). Players connect letters on a wheel to form words that fill a crossword grid, and every level is a new stop on a journey through the cosmos. It ships under its own brand at cosmowords.games.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/cosmo-words-crossword-puzzle/id6758676254)
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.cosmowords.game.crossword)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/cosmo-words-crossword-puzzle/id6758676254?pt=127606142&ct=github-cosmowords-readme&mt=8)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.cosmowords.game.crossword&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dcosmowords)
 
 > This repository holds the public product documentation for CosmoWords.
 
@@ -17,7 +17,7 @@ CosmoWords is a space themed word puzzle game for iOS and Android developed by F
 | Platforms | iOS, Android |
 | Price | Free to download |
 | Category | Games (Word, Puzzle) |
-| Website | https://cosmowords.games |
+| Website | [https://cosmowords.games](https://cosmowords.games?utm_source=github&utm_medium=readme&utm_campaign=cosmowords) |
 | Privacy policy | https://cosmowords.games/privacy-policy.html |
 | Terms | https://cosmowords.games/terms-of-service.html |
 | Accessibility | https://cosmowords.games/accessibility.html |
@@ -48,7 +48,7 @@ From the App Store on iPhone and from Google Play on Android, using the links ab
 **Is CosmoWords related to Cosmo Puzzle?**
 Both are First Point games with a space theme, but they are separate apps: CosmoWords is a word puzzle, Cosmo Puzzle is a match-3 game.
 
-More about the game is at https://cosmowords.games.
+More about the game is at [https://cosmowords.games](https://cosmowords.games?utm_source=github&utm_medium=readme&utm_campaign=cosmowords).
 
 ## Screenshots
 
@@ -65,10 +65,10 @@ More about the game is at https://cosmowords.games.
 
 ## Official links
 
-- Website: https://cosmowords.games
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/us/app/cosmo-words-crossword-puzzle/id6758676254
-- Google Play: https://play.google.com/store/apps/details?id=com.cosmowords.game.crossword
+- Website: [https://cosmowords.games](https://cosmowords.games?utm_source=github&utm_medium=readme&utm_campaign=cosmowords)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=cosmowords) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/us/app/cosmo-words-crossword-puzzle/id6758676254](https://apps.apple.com/us/app/cosmo-words-crossword-puzzle/id6758676254?pt=127606142&ct=github-cosmowords-readme&mt=8)
+- Google Play: [https://play.google.com/store/apps/details?id=com.cosmowords.game.crossword](https://play.google.com/store/apps/details?id=com.cosmowords.game.crossword&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dcosmowords)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
